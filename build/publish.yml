@@ -1,7 +1,7 @@
 steps:
 - task: GitHubRelease@1
   inputs:
-    gitHubConnection: oauth
+    gitHubConnection: Monaco
     repositoryName: '$(Build.Repository.Name)'
     action: 'edit'
     target: '$(Build.SourceVersion)'
